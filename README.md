@@ -23,6 +23,10 @@ https://github.com/user-attachments/assets/dba2c210-f409-4943-9b57-06ffc75663bb
 * **System logs**: Sort system logs by date, time, syslog facilities, priority, message, etc
 * **Mobile-first**: Everything is designed with small mobile screens in mind and can be installed as mobile app
 
+## Installation
+With docker: `docker compose up -d`
+Withotu docker: `npm install && npx vite build && node main.js`
+
 ## Security
 
 The app uses 'session' to handle connections. When the user initiate a connection, it will send the server login credentials to the backend that will be stored in a hashmap. The server will then generate a random id via CSPRNG as the hashmap key that the user will then use to interact with the server they want to manage. The frontend will also send a 'ping' message every 5 seconds, when the tab closed / connection is lost for over 10 seconds, the 'session' will be automatically destroyed from the backend. It doesn't use traditional browser session as it's not possible to interact with multiple servers via different browser tabs this way. All saved credentials are stored locally in the user browser via localstorage. There is no database on the backend.

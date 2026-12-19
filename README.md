@@ -1,6 +1,6 @@
-# ZeroAgent
+# AtomPanel
 
-ZeroAgent is an agentless (no install) multi-server management tool that allows you to manage multiple linux servers without any installation with mobile-first design. It is especially useful for software houses managing a fleet of Linux servers or medium sized SaaS where you are a few clicks away to restart a crashed container, see error logs, manage files, etc. Demo section available at the bottom
+Atom Panel is an agentless (no install) multi-server management tool that allows you to manage multiple linux servers without any installation with mobile-first design. It is especially useful for software houses managing a fleet of Linux servers or medium sized SaaS where you are a few clicks away to restart a crashed container, see error logs, manage files, etc. Demo section available at the bottom
 
 ## Why it's superior to other alternatives
 

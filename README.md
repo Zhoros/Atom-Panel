@@ -36,6 +36,3 @@ Planned features by priority:
 * File transfer between 2 servers in 1 menu as if it's moving files between 2 local folders
 * Media streaming e.g. audio, video, etc from Linux server to web app directly + document viewer
 * One click installation e.g. n8n, wordpress, etc with dedicated reverse proxy management menu (caddy only, via caddy api)
-
-## Demo
-

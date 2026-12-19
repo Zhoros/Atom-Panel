@@ -24,8 +24,8 @@ https://github.com/user-attachments/assets/dba2c210-f409-4943-9b57-06ffc75663bb
 * **Mobile-first**: Everything is designed with small mobile screens in mind and can be installed as mobile app
 
 ## Installation
-With docker: `docker compose up -d`
-Withotu docker: `npm install && npx vite build && node main.js`
+With docker: `docker compose up -d`  
+Without docker: `npm install && npx vite build && node main.js`
 
 ## Security
 

@@ -1,0 +1,11 @@
+services:
+  test:
+    build: .
+    container_name: test
+    networks:
+      - global
+    restart: unless-stopped
+
+networks:
+  global:
+    external: true
